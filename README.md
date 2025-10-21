@@ -25,11 +25,4 @@
 
 ---
 
-### 📫 Como me encontrar
-📧 **Email:** pedrocostaw222@gmail.com 
-💼 [LinkedIn](www.linkedin.com/in/pedro-costa-widholzer-0b4b90242)  
-🌐 [Portfólio](https://seusite.com)
-
----
-
 ⭐ *“Código limpo é como poesia: simples, elegante e direto ao ponto.”*
